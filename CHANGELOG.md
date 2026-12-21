@@ -1,3 +1,6 @@
+## 1.3.1
+* Docs: new versions are published to the AppsOnAir specs repo (CocoaPods Trunk is read-only). Add both `source` lines to your Podfile, see the README. No code changes.
+
 ## 1.3.0
 * Supports iOS 27 and Xcode 27.
 * Minimum iOS version is now 15.0 (Xcode 27 can't build for anything lower).
